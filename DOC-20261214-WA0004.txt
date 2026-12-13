@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uniabujafootballstatistics.com.ng/sitemap.xml
